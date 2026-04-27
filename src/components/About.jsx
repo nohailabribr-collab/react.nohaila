@@ -5,7 +5,7 @@ import React from "react";
 export default function About() {
   return (
     <section className="about">
-      <img src="/hotel.jpeg" alt="" />
+      <img src="/hotel 2.jpg" alt="" />
 
       <div>
         <h2>À propos</h2>
